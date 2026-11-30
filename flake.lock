@@ -444,17 +444,17 @@
     "pi-claude-bridge": {
       "flake": false,
       "locked": {
-        "lastModified": 1794862176,
-        "narHash": "sha256-y7AU77cK1S1poglQA3UmnR8kul3LO3HB8dft5uJ+eMU=",
+        "lastModified": 1795836773,
+        "narHash": "sha256-9a2QELBNyFBof1NC7ZDf8YsGr15unSPo64vFy88FHU0=",
         "owner": "elidickinson",
         "repo": "pi-claude-bridge",
-        "rev": "5ea9bb88bd54395c1fe38cc95ec2ce1dbdcf15cc",
+        "rev": "28c4125166f6b0c1b43eab5c7c9b6b5a86a71be1",
         "type": "github"
       },
       "original": {
         "owner": "elidickinson",
         "repo": "pi-claude-bridge",
-        "rev": "5ea9bb88bd54395c1fe38cc95ec2ce1dbdcf15cc",
+        "rev": "28c4125166f6b0c1b43eab5c7c9b6b5a86a71be1",
         "type": "github"
       }
     },
