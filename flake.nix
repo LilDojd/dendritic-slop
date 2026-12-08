@@ -76,7 +76,7 @@
     };
 
     pi-claude-bridge = {
-      url = "github:elidickinson/pi-claude-bridge/28c4125166f6b0c1b43eab5c7c9b6b5a86a71be1";
+      url = "github:elidickinson/pi-claude-bridge/64679c793a27c32bb6c88d8f5544a2e8bd757e03";
       flake = false;
     };
 
