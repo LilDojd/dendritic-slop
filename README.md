@@ -45,6 +45,7 @@ in
   };
 
   programs.claude-code.enable = true;
+  programs.claude-code.plugins.egm = slop.claudePlugins.egm;
   programs.pi.coding-agent.enable = true;
   dendriticSlop.piPackages = [ slopPackages.pi-ask-user ];
 
@@ -66,6 +67,8 @@ When used from NixOS, pass the module through `home-manager.sharedModules`.
 
 Defaults `programs.claude-code.package` to `llm-agents.nix`, disables the auto-updater,
 and enables `enableMcpIntegration`, so `programs.mcp.servers` reach Claude Code.
+
+`claudePlugins.egm` is the full [Elephant-Goldfish Model](https://egm.dev/) plugin, including its reviewer agents. After activation, start a new Claude Code session and run `/egm:egm-review`. Upstream requires Claude Code 2.1.271 or later for reviewer isolation.
 
 ### `pi`
 

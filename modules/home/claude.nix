@@ -1,5 +1,7 @@
 { inputs, ... }:
 {
+  flake.claudePlugins.egm = inputs.egm.outPath;
+
   flake.modules.homeManager.claude =
     { lib, pkgs, ... }:
     {

@@ -142,6 +142,23 @@
         "type": "github"
       }
     },
+    "egm": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796345861,
+        "narHash": "sha256-1aKNiGSUN7Wy3kS+dielXvc8RBr+jOMD320lHbF6PXk=",
+        "owner": "google",
+        "repo": "elephant-goldfish-model",
+        "rev": "95a088f4348798a1e0053d026d27d9b4b81ec613",
+        "type": "github"
+      },
+      "original": {
+        "owner": "google",
+        "ref": "v0.2.0",
+        "repo": "elephant-goldfish-model",
+        "type": "github"
+      }
+    },
     "flake-parts": {
       "inputs": {
         "nixpkgs-lib": [
@@ -545,6 +562,7 @@
         "actionbook-rust-skills": "actionbook-rust-skills",
         "astral-agent-skills": "astral-agent-skills",
         "claude-plugins-official": "claude-plugins-official",
+        "egm": "egm",
         "flake-parts": "flake-parts",
         "herdr-plugin-jj-workspace": "herdr-plugin-jj-workspace",
         "home-manager": "home-manager",

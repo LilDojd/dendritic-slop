@@ -24,6 +24,11 @@
       flake = false;
     };
 
+    egm = {
+      url = "github:google/elephant-goldfish-model/v0.2.0";
+      flake = false;
+    };
+
     flake-parts = {
       url = "github:hercules-ci/flake-parts";
       inputs.nixpkgs-lib.follows = "nixpkgs";
